@@ -1,4 +1,4 @@
-# 🚀 Smart Social Connect
+# 🚀 social-grid-connect
 
 > A Modern Floating WhatsApp Chat Plugin for WordPress  
 > Smart Business Hours • Auto Messages • CTA Customization • Analytics
@@ -7,7 +7,7 @@
 
 ## 📌 About The Plugin
 
-**Smart Social Connect** allows website visitors to instantly start a WhatsApp conversation directly from your WordPress website using a beautiful floating chat widget.
+**social-grid-connect** allows website visitors to instantly start a WhatsApp conversation directly from your WordPress website using a beautiful floating chat widget.
 
 Designed for:
 - 🛒 WooCommerce stores
